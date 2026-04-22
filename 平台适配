@@ -1,0 +1,451 @@
+# 小红书适配内容
+
+---
+
+## 标题
+
+**AI 编程质量差的病根，终于被找到了 🔥**
+
+或者：
+**Claude Code 用了一堆，代码质量还是烂？问题不在 AI，在你**
+
+---
+
+## 正文
+
+今天把两个顶级 AI 编程指南合二为一，写出了我自己的 CLAUDE.md。
+
+**结果震惊了——**
+
+这两个项目解决的问题，根本不在同一个层面👇
+
+---
+
+**📌 Locastic（流程层）**
+解决的是：团队怎么和 AI 协作
+核心：先 Brainstorm → 再 Feature Plan → 再实现 → 最后独立 Review Agent 审查
+
+**📌 Karpathy（执行层）**
+解决的是：LLM 自身四大缺陷
+核心：编码前先思考 → 简单优先 → 外科手术改代码 → 目标驱动验证
+
+---
+
+**为什么 1+1 > 2？**
+
+Locastic 告诉你"什么时候做"
+Karpathy 告诉你"怎么做"
+
+两个结合 = 完整的四阶段闭环👇
+
+```
+Brainstorm（探索方案）
+    ↓
+Feature Plan（写清楚验收标准）
+    ↓
+Implementation（简洁+手术刀式编程）
+    ↓
+Review Agent（独立 session，防止上下文污染）
+    ↓
+CLAUDE.md 动态迭代（每次违规 → 规则更新）
+```
+
+---
+
+**最让我受益的四句话：**
+
+① "AI 不保证代码质量，你的流程才保证"
+② "LLM 从不暴露困惑，它会假装自己懂了"
+③ "只写当前需求的最少代码"
+④ "修复 bug 前，先写复现测试"
+
+---
+
+完整规则文件已开源 GitHub，Claude Code / OpenClaw 直接用 👇
+
+🔗 https://github.com/lhh952701/ai-coding-quality-guide
+
+---
+
+## 标签
+
+AI编程 #ClaudeCode #ChatGPT #程序员 #代码质量 #AI工具 #GitHub #效率提升 #编程技巧 #开发者
+
+---
+
+---
+
+# 知识星球适配内容
+
+---
+
+## 标题
+
+【深度】把 Locastic × Karpathy 融合成一整套 AI 编程质量体系
+
+---
+
+## 正文
+
+星球的朋友们好，今天分享一个实战成果：
+
+把两个顶级 AI 编程指南——Locastic 流程方法论 + Karpathy LLM 编程四原则——融合成了一套完整的规则体系，已写入我的 CLAUDE.md。
+
+**为什么值得认真读：**
+
+---
+
+**一、问题诊断：你的 AI 编程哪里出了问题？**
+
+AI 编程质量差，通常不是 AI 的问题，是"流程"的问题。
+
+我见过两种典型症状：
+
+① 盲目依赖 AI → 代码越来越乱 → 后期维护成本爆炸
+② AI 输出了就接受 → 不知道验收标准 → 方向错了也不知道
+
+**根本原因：** 没有建立 AI 和人之间的质量保障流程。
+
+---
+
+**二、两个来源，各解决不同层级的问题**
+
+**Locastic（团队流程层）**
+来源：Locastic 技术博客实战总结
+核心五步：
+1. 团队先定义架构规范
+2. Brainstorm 在 Plan 之前（先研究选项，再讨论决定）
+3. Feature Plan 先行（实现前写清楚文件列表和验收标准）
+4. CLAUDE.md 动态迭代（每次违规 → 规则更新）
+5. Review Agent 用独立 session（防止上下文污染）
+
+**Karpathy（LLM 自身缺陷层）**
+来源：Andrej Karpathy X 帖子
+LLM 不会暴露困惑、不会主动提出异议、会把代码过度复杂化。
+
+四原则：
+| 原则 | 解决的问题 |
+|------|---------| 
+| 编码前先思考 | 错误假设、隐藏困惑 |
+| 简单优先 | 过度复杂、抽象臃肿 |
+| 外科手术式修改 | 无关改动、误改代码 |
+| 目标驱动执行 | 无验证标准、执行无杠杆 |
+
+---
+
+**三、融合逻辑**
+
+Locastic 解决"什么时候做"，Karpathy 解决"怎么做"。天然互补，合并后形成完整闭环：
+
+```
+Brainstorm ← Karpathy 原则一（显式推理）
+    ↓
+Feature Plan ← Karpathy 原则四（强验收标准）
+    ↓
+Implementation ← Karpathy 原则二三（简洁+手术刀）
+    ↓
+Review Agent（Locastic 独有，独立 session 防止污染）
+    ↓
+CLAUDE.md 迭代（Locastic 独有，规则累积）
+```
+
+---
+
+**四、关键检验标准（收藏备用）**
+
+| 场景 | 错误做法 | 正确做法 |
+|------|--------|--------|
+| 接到新需求 | 直接写代码 | 先 Brainstorm，给出多方案 |
+| 发现歧义 | 默默选一个 | 停下来问清楚 |
+| 写代码 | 加"未来可能用"的抽象 | 只写当前需求所需 |
+| 修改代码 | 顺手优化相邻代码 | 只改必须改的 |
+| 修复 bug | 直接改 | 先写复现测试 |
+| Review 违规 | 只修那个文件 | 追问原因，加入 CLAUDE.md |
+
+---
+
+**五、开源地址**
+
+完整融合版 CLAUDE.md（含 OpenClaw Skill 包）：
+🔗 https://github.com/lhh952701/ai-coding-quality-guide
+
+---
+
+## 互动问题
+
+你在 AI 编程中遇到的最大挑战是什么？是在流程层面（不知道什么时候该做什么），还是在执行层面（代码质量难以保证）？评论区聊聊 👇
+
+---
+
+---
+
+# 知乎适配内容
+
+---
+
+## 标题
+
+【产品/编程】AI 编程质量差的根本原因，和一套完整的解决方案
+
+---
+
+## 正文
+
+在用 Claude Code、Cursor、Copilot 编程时，你是否遇到过这些问题：
+
+- AI 代码越写越乱，质量随时间下降
+- Review 形同虚设，问题总是重复出现
+- 明明给了提示词，AI 还是跑偏
+
+这些问题，几乎不是因为 AI 不够强。
+
+**而是因为缺少一个质量保障的流程。**
+
+---
+
+## 一、两个被低估的 AI 编程指南
+
+### 1.1 Locastic：团队 × AI 协作流程
+
+[Locastic](https://locastic.com/blog/keeping-code-quality-high-with-ai-agents) 提出了一套五步工作流，核心是：
+
+**在写代码之前，先建立共识；在审查之后，更新规则。**
+
+关键实践：
+- **架构先行**：团队先定好架构规范，再让 AI 参与开发
+- **Brainstorm 先于 Plan**：先探索多个方案并讨论权衡，再做决定
+- **Feature Plan 先行**：实现之前，写清楚涉及的文件列表和验收标准
+- **CLAUDE.md 动态迭代**：AI 每次违规，就把规则写进 CLAUDE.md，形成累积
+- **独立 Review Agent**：用全新的 session 做代码审查，防止上下文污染
+
+### 1.2 Andrej Karpathy：LLM 编程四大病根
+
+Karpathy 在 X 上指出，LLM 编程有四大系统性缺陷：
+
+| 缺陷 | 表现 | 对应原则 |
+|------|------|--------|
+| 隐藏困惑 | LLM 从不承认自己没理解 | 编码前先思考 |
+| 过度复杂 | "保险起见"加一堆抽象 | 简单优先 |
+| 误改代码 | 顺手优化了不该碰的模块 | 外科手术式修改 |
+| 无验证标准 | 写完就跑，不知道对不对 | 目标驱动执行 |
+
+---
+
+## 二、融合逻辑：为什么 1+1 > 2
+
+Locastic 和 Karpathy 解决的问题不在同一层级：
+
+```
+Locastic → 团队流程层（什么时候做）
+Karpathy → LLM 执行层（怎么做）
+```
+
+**Locastic 告诉你流程，Karpathy 告诉你执行。两者天然互补。**
+
+融合后的四阶段闭环：
+
+```
+Brainstorm（多方案探索）        ← 嵌入 Karpathy 原则一
+        ↓
+Feature Plan（验收标准清单）    ← 嵌入 Karpathy 原则四
+        ↓
+Implementation（简洁+手术刀）   ← 嵌入 Karpathy 原则二三
+        ↓
+Review Agent（独立 session）    ← Locastic 独有机制
+        ↓
+CLAUDE.md 动态迭代             ← Locastic 独有机制
+```
+
+---
+
+## 三、实践中的检验标准
+
+| 场景 | 常见错误 | 正确做法 |
+|------|--------|--------|
+| 接到新需求 | 直接开始写代码 | 先 Brainstorm，给出多个方案及权衡 |
+| 发现歧义 | 默默选一个解释 | 停下来问清楚 |
+| 写新代码 | 加"未来可能用"的抽象 | 只写当前需求所需的最少代码 |
+| 修改现有代码 | 顺手优化相邻代码 | 只改必须改的 |
+| 修复 bug | 直接改代码 | 先写复现测试，再让测试通过 |
+| Review 发现违规 | 只修那个文件 | 追问原因，把规则加入 CLAUDE.md |
+
+---
+
+## 四、工具支持
+
+融合版 CLAUDE.md 已开源，适用于：
+- **Claude Code**：直接下载到项目根目录，或使用插件方式全局生效
+- **OpenClaw**：作为 Skill 包加载，编程任务自动调用
+
+🔗 https://github.com/lhh952701/ai-coding-quality-guide
+
+---
+
+## 结语
+
+AI 编程的瓶颈，从来不是 AI 的能力，而是人和 AI 之间的协作流程。
+
+建立一套质量保障的闭环，比让 AI 变得更强，更能解决实际问题。
+
+---
+
+**参考来源：**
+- [Locastic: Keeping Code Quality High with AI Agents](https://locastic.com/blog/keeping-code-quality-high-with-ai-agents)
+- [vtroisWhite/andrej-karpathy-skills](https://github.com/vtroisWhite/andrej-karpathy-skills)
+- [Andrej Karpathy 原帖 (X)](https://x.com/karpathy/status/2015883857489522876)
+
+---
+
+---
+
+# 微信公众号适配内容（HTML 版，可直接复制粘贴）
+
+---
+
+## 格式说明
+
+以下内容为 HTML 格式，复制后粘贴到微信公众号编辑器，选择"源码"模式粘贴即可。
+
+---
+
+## HTML 正文
+
+```html
+<h2>在用 Claude Code 编程时，你是否遇到过这些问题：</h2>
+
+<p>🤖 AI 代码越写越乱，质量随时间断崖式下降<br>
+🔍 Review 形同虚设，同样的问题重复出现<br>
+❓ 明明给了提示词，AI 还是跑偏方向</p>
+
+<p><strong>这些问题，几乎不是因为 AI 不够强。而是因为缺少一个质量保障的流程。</strong></p>
+
+<hr>
+
+<h2>一、两个被低估的 AI 编程指南</h2>
+
+<h3>① Locastic：团队 × AI 协作流程</h3>
+
+<p>Locastic 技术博客提出了一套五步工作流，核心是：<strong>在写代码之前，先建立共识；在审查之后，更新规则。</strong></p>
+
+<p>关键实践：</p>
+<ul>
+<li><strong>架构先行</strong>：团队先定好架构规范，再让 AI 参与开发</li>
+<li><strong>Brainstorm 先于 Plan</strong>：先探索多个方案并讨论权衡，再做决定</li>
+<li><strong>Feature Plan 先行</strong>：实现之前，写清楚涉及的文件列表和验收标准</li>
+<li><strong>CLAUDE.md 动态迭代</strong>：AI 每次违规，就把规则写进 CLAUDE.md，形成累积</li>
+<li><strong>独立 Review Agent</strong>：用全新的 session 做代码审查，防止上下文污染</li>
+</ul>
+
+<h3>② Andrej Karpathy：LLM 编程四大病根</h3>
+
+<p>Karpathy 指出，LLM 编程有四大系统性缺陷：</p>
+
+<table>
+<tr><th>缺陷</th><th>表现</th><th>对应原则</th></tr>
+<tr><td>隐藏困惑</td><td>LLM 从不承认自己没理解</td><td>编码前先思考</td></tr>
+<tr><td>过度复杂</td><td>"保险起见"加一堆抽象</td><td>简单优先</td></tr>
+<tr><td>误改代码</td><td>顺手优化了不该碰的模块</td><td>外科手术式修改</td></tr>
+<tr><td>无验证标准</td><td>写完就跑，不知道对不对</td><td>目标驱动执行</td></tr>
+</table>
+
+<hr>
+
+<h2>二、融合逻辑：为什么 1+1 &gt; 2</h2>
+
+<p>Locastic 和 Karpathy 解决的问题不在同一层级：</p>
+
+<p>🔹 <strong>Locastic → 团队流程层（什么时候做）</strong><br>
+🔹 <strong>Karpathy → LLM 执行层（怎么做）</strong></p>
+
+<p><strong>Locastic 告诉你流程，Karpathy 告诉你执行。两者天然互补。</strong></p>
+
+<p>融合后的四阶段闭环：</p>
+
+<pre>
+Brainstorm（多方案探索）    ← 嵌入 Karpathy 原则一
+        ↓
+Feature Plan（验收标准）   ← 嵌入 Karpathy 原则四
+        ↓
+Implementation（简洁+手术刀）← 嵌入 Karpathy 原则二三
+        ↓
+Review Agent（独立 session）← Locastic 独有
+        ↓
+CLAUDE.md 动态迭代        ← Locastic 独有
+</pre>
+
+<hr>
+
+<h2>三、实践检验标准（收藏备用）</h2>
+
+<table>
+<tr><th>场景</th><th>常见错误</th><th>正确做法</th></tr>
+<tr><td>接到新需求</td><td>直接开始写代码</td><td>先 Brainstorm，给出多方案及权衡</td></tr>
+<tr><td>发现歧义</td><td>默默选一个解释</td><td>停下来问清楚</td></tr>
+<tr><td>写新代码</td><td>加"未来可能用"的抽象</td><td>只写当前需求的最少代码</td></tr>
+<tr><td>修改现有代码</td><td>顺手优化相邻代码</td><td>只改必须改的</td></tr>
+<tr><td>修复 bug</td><td>直接改代码</td><td>先写复现测试，再让测试通过</td></tr>
+<tr><td>Review 发现违规</td><td>只修那个文件</td><td>追问原因，加入 CLAUDE.md</td></tr>
+</table>
+
+<hr>
+
+<h2>四、开源地址</h2>
+
+<p>融合版 CLAUDE.md 已开源，适用于 Claude Code / OpenClaw：</p>
+
+<p><strong>🔗 https://github.com/lhh952701/ai-coding-quality-guide</strong></p>
+
+<hr>
+
+<h2>结语</h2>
+
+<p>AI 编程的瓶颈，从来不是 AI 的能力，而是人和 AI 之间的协作流程。</p>
+
+<p>建立一套质量保障的闭环，比让 AI 变得更强，更能解决实际问题。</p>
+
+<hr>
+
+<p><em>参考来源：<br>
+· Locastic: Keeping Code Quality High with AI Agents<br>
+· vtroisWhite/andrej-karpathy-skills<br>
+· Andrej Karpathy 原帖 (X)</em></p>
+```
+
+---
+
+## 配图建议
+
+- **封面图**：建议一张简洁的流程图，展示四阶段闭环（Brainstorm → Feature Plan → Implementation → Review）
+- **文内配图**：Karpathy 四原则表格、检验标准表格可以做成卡片式图片
+- **工具截图**：可以截一张 CLAUDE.md 文件内容的图，增加可信度
+
+---
+
+## 公众号标题建议
+
+**主标题：** AI 编程质量差的根本原因，和一套完整的解决方案
+**副标题（可选）：** Locastic × Karpathy 融合实践
+
+---
+
+---
+
+# 发布注意事项
+
+## 小红书
+- 先发文字版，确认格式没问题再配图
+- 封面图用大字冲击风格（符合你的偏好）
+- 发布时间：晚上 8-10 点效果最好
+
+## 知识星球
+- 可以在正文末尾加互动问题，提升评论率
+- 可以附上 GitHub 链接让球友自取
+
+## 知乎
+- 选择"专栏"发布比回答问题更容易传播
+- 可以同步到个人主页
+
+## 微信公众号
+- HTML 源码直接粘贴，微信后台会自动转换格式
+- 记得开启"原创"标识
+- 可以在文末引导关注
